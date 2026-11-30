@@ -35,7 +35,8 @@ python hybrid_rag.py
 Type a question. The program prints the BM25 and vector rankings, the fused results, and the answer. Type `quit` to stop.
 
 ## Document collection
-Describe your PDFs here (name, topic, number of pages).
+
 
 ## Sample output
-Add screenshots or pasted output of 3-4 questions here.
+<img width="686" height="431" alt="image" src="https://github.com/user-attachments/assets/fe1fc486-057c-46f7-9a8a-5d89848f4fc7" />
+
